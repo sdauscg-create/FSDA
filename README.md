@@ -1,6 +1,6 @@
 # FSDA
 
-Core implementation of *Frequency-Guided Self-Training for Cross-Domain Coastal Wetland Mapping*.
+*Frequency-Guided Self-Training for Cross-Domain Coastal Wetland Mapping*.
 
 Core classes: `FSDA`, `WaveletTransformEnhancement`, `MiTB5`, `FSDAHead`, `FairSourceOnly`, `FairDAN`, `FairDANN`, `FairAdvEnt`, `FairCLAN`, `FairAdaptSegNet`, `FairProDA`, and `FairProCA`. `FSDAHead` is the multi-scale context decoder.
 
