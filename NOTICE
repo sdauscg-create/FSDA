@@ -1,0 +1,25 @@
+FSDA
+Copyright 2026 FSDA authors
+
+Except for fsda/models/mit.py, the source files in this distribution are
+provided under the Apache License, Version 2.0.
+
+fsda/models/mit.py contains code derived from SegFormer:
+Copyright 2021 NVIDIA Corporation
+https://github.com/NVlabs/SegFormer
+It is provided under the NVIDIA Source Code License for SegFormer reproduced
+in licenses/SEGFORMER_LICENSE, including its non-commercial use limitation.
+
+This project builds on interfaces and implementation patterns from:
+
+MMSegmentation
+Copyright 2020-2021 OpenMMLab
+https://github.com/open-mmlab/mmsegmentation
+
+DAFormer
+Copyright 2021-2022 ETH Zurich and Lukas Hoyer
+https://github.com/lhoyer/DAFormer
+
+The comparison adapters in fsda/models/fair_adapters.py and their supporting
+losses in fsda/models/fair_losses.py are FSDA implementations of the named
+published algorithms and are provided under the Apache License, Version 2.0.

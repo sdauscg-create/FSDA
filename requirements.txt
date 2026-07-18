@@ -1,0 +1,5 @@
+torch==1.7.1+cu110
+mmcv-full==1.4.0
+mmsegmentation==0.16.0
+timm==0.3.2
+pytorch-wavelets==1.3.0
